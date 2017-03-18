@@ -1,6 +1,6 @@
 ### SecureHeaders Project it is powered by
 
-Thanks for open 
+We really appreciate and thank open initiatives and companies that encourage the development and improvement of projects such as:
 
 ##### E-Charts
 <img src="https://raw.githubusercontent.com/ecomfe/echarts/master/asset/logo.png" height="75"></img>  
